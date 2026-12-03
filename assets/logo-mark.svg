@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>GFVC mark: words, a kernel, a sealed block</title>
+  <rect width="512" height="512" rx="0" fill="#0d1210"/>
+  <!-- hexagonal seal: the cache entry / block -->
+  <polygon points="256,40 443,148 443,364 256,472 69,364 69,148" fill="none" stroke="#2d3933" stroke-width="10"/>
+  <polygon points="256,72 415,164 415,348 256,440 97,348 97,164" fill="none" stroke="#e2e8e2" stroke-width="3" opacity="0.35"/>
+  <!-- three lines of language, uneven like prose -->
+  <rect x="128" y="196" width="92" height="18" fill="#8f9d96"/>
+  <rect x="128" y="247" width="64" height="18" fill="#8f9d96"/>
+  <rect x="128" y="298" width="80" height="18" fill="#8f9d96"/>
+  <!-- the turnstile: ⊢, "proves" -->
+  <rect x="236" y="168" width="22" height="176" fill="#ef6253"/>
+  <rect x="236" y="245" width="118" height="22" fill="#ef6253"/>
+  <!-- the sealed result -->
+  <rect x="354" y="226" width="60" height="60" fill="none" stroke="#e2e8e2" stroke-width="10"/>
+  <rect x="372" y="244" width="24" height="24" fill="#e2e8e2"/>
+</svg>

@@ -1,0 +1,8 @@
+{
+  "name": "signer-quorum",
+  "namespace": "GFVC.SignerQuorum",
+  "entry": "allow",
+  "theorems": ["meets_spec", "one_signer_never_enough"],
+  "spec_reading": "A transfer is allowed exactly when the list of approvals, with duplicates removed, names at least three of the five signers.",
+  "try": ["[0, 1, 2]", "[0, 0, 0, 1]", "[4, 3, 4, 1]"]
+}

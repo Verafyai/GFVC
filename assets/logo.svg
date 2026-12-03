@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400">
+  <title>GFVC: Verafy Generative Formal Verification Compiler</title>
+  <rect width="1280" height="400" fill="#0d1210"/>
+  <g transform="translate(40,40) scale(0.625)">
+    <polygon points="256,40 443,148 443,364 256,472 69,364 69,148" fill="none" stroke="#2d3933" stroke-width="10"/>
+    <polygon points="256,72 415,164 415,348 256,440 97,348 97,164" fill="none" stroke="#e2e8e2" stroke-width="3" opacity="0.35"/>
+    <rect x="128" y="196" width="92" height="18" fill="#8f9d96"/>
+    <rect x="128" y="247" width="64" height="18" fill="#8f9d96"/>
+    <rect x="128" y="298" width="80" height="18" fill="#8f9d96"/>
+    <rect x="236" y="168" width="22" height="176" fill="#ef6253"/>
+    <rect x="236" y="245" width="118" height="22" fill="#ef6253"/>
+    <rect x="354" y="226" width="60" height="60" fill="none" stroke="#e2e8e2" stroke-width="10"/>
+    <rect x="372" y="244" width="24" height="24" fill="#e2e8e2"/>
+  </g>
+  <text x="400" y="200" font-family="'DejaVu Sans Mono', 'IBM Plex Mono', Menlo, monospace" font-size="132" font-weight="700" fill="#e2e8e2" letter-spacing="10">GFVC</text>
+  <text x="404" y="262" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="30" fill="#8f9d96">Verafy Generative Formal Verification Compiler</text>
+  <text x="404" y="308" font-family="'DejaVu Sans Mono', 'IBM Plex Mono', Menlo, monospace" font-size="24" fill="#ef6253">words ⊢ verified code ⊢ cache ⊢ chain</text>
+</svg>

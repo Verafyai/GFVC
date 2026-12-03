@@ -1,0 +1,8 @@
+{
+  "name": "daily-outflow",
+  "namespace": "GFVC.DailyOutflow",
+  "entry": "approve",
+  "theorems": ["meets_spec", "day_total_bounded"],
+  "spec_reading": "A payment is approved only if what already went out today plus this payment is at most the daily limit; over a whole day the total sent never exceeds the limit.",
+  "try": ["1000 900 100", "1000 900 101", "1000 0 1000"]
+}

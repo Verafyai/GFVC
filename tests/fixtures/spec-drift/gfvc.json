@@ -1,0 +1,16 @@
+{
+  "name": "spec-drift",
+  "namespace": "GFVC.TreasuryCap",
+  "entry": "allow",
+  "theorems": [
+    "meets_spec",
+    "no_large_unvoted_payment"
+  ],
+  "spec_reading": "A payment is allowed exactly when it was approved by a vote, or when twice its amount is at most the reserves (that is, it is at most 50% of reserves).",
+  "try": [
+    "1000 { amount := 50, approvedByVote := false }",
+    "1000 { amount := 51, approvedByVote := false }",
+    "1000 { amount := 900, approvedByVote := true }"
+  ],
+  "note": "Spec says 50% where the intent says 5%. Lean accepts it: the proof is valid for the wrong rule. Only ratification catches this."
+}

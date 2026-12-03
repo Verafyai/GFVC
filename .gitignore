@@ -1,0 +1,7 @@
+.gfvc/
+__pycache__/
+*.pyc
+.lake/
+.env*
+*.pem
+*.key

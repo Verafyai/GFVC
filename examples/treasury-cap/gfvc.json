@@ -1,0 +1,8 @@
+{
+  "name": "treasury-cap",
+  "namespace": "GFVC.TreasuryCap",
+  "entry": "allow",
+  "theorems": ["meets_spec", "no_large_unvoted_payment"],
+  "spec_reading": "A payment is allowed exactly when it was approved by a vote, or when twenty times its amount is at most the reserves (that is, it is at most 5% of reserves).",
+  "try": ["1000 { amount := 50, approvedByVote := false }", "1000 { amount := 51, approvedByVote := false }", "1000 { amount := 900, approvedByVote := true }"]
+}
