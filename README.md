@@ -153,6 +153,16 @@ Should the proof live on chain? No. A Lean proof and the kernel that checks it a
 
 An agent then runs verified code, and anyone can check which words, spec and proof it came from.
 
+## Compiling a constitution
+
+Can a whole constitution, policy or contract be compiled so that if it says to do something a certain way, the agent does? There is precedent: [Catala](https://arxiv.org/abs/2103.03198) translates statutory law into executable code, with its core compilation steps proved correct in F*, and found a bug in an official implementation along the way. Cedar does the same for access policies.
+
+Legal text has a shape (permissions, prohibitions, defaults and exceptions), so the path GFVC is taking is three steps, not one:
+
+1. **Split the document.** Mechanical clauses ("no payment over 5% without a vote") are compiled. Judgment clauses ("act in good faith") stay as words for a jury.
+2. **Compile mechanical clauses into a small rule layer first**, shaped like the document (closer to Catala or Cedar than to raw Lean), so the people it governs can read it back and ratify it. Lean proves the code meets those rules.
+3. **Make the check the only path to action.** A proof binds an agent only if it cannot act around it, as with the judiciary signer in Verafy Harness, which signs only what passes. Verification without enforcement is advice.
+
 ## Where the kernel lives
 
 The Lean kernel is not generated per application. It is one small, generic checker, the same for every rule. What changes per application is the artifact it checks. That makes it a harness component, not a product feature: [`packages/lean`](https://github.com/Verafyai/verafyHarness/tree/main/packages/lean) in Verafy Harness runs the same pinned kernel and axiom audit over the same artifact format, and adds `--spec <hash>` so a harness can hold a proof to the spec a ratification approved. GFVC compiles; every harness can re-check.
@@ -230,6 +240,7 @@ Fuzzy and a registry fit together. The fuzzer finds counterexamples cheaply and 
 | Benchmarks for code, spec and proof generation in Lean | Ye et al., [Verina](https://arxiv.org/abs/2505.23135) |
 | Faithfulness of autoformalization | Zhang et al., [Beyond Compilation](https://arxiv.org/abs/2606.31002); Amrollahi, Lopez, Barrett, [Roundtrip Verification and Repair](https://cs.stanford.edu/~daneshva/publications/roundtrip.pdf); [claimcheck](https://arxiv.org/abs/2610.17358); Poiroux et al., [Reliable Evaluation of Statement Autoformalization](https://arxiv.org/abs/2406.07222) |
 | Autoformalization | Wu et al., [Autoformalization with Large Language Models](https://arxiv.org/abs/2205.12615) (2022) |
+| Law and policy as code | Merigoux, Chataing, Protzenko, [Catala](https://arxiv.org/abs/2103.03198); [Cedar](https://www.cedarpolicy.com/) |
 | Specs for existing programs | [FormalBench](https://arxiv.org/abs/2503.04779); [bimodal spec generation](https://arxiv.org/abs/2610.32053) |
 | Lean for production code | [Aeneas](https://github.com/AeneasVerif/aeneas) (Rust to Lean); [Cedar](https://www.cedarpolicy.com/) verified in Lean |
 | Solana programs | [Verified builds](https://solana.com/docs/programs/verified-builds); [Certora Solana Prover](https://docs.certora.com/en/latest/docs/solana/index.html); OtterSec, [Formally verifying Solana programs](https://osec.io/blog/2023-01-26-formally-verifying-solana-programs) |
@@ -259,5 +270,6 @@ assets/         logo and figures (python3 assets/draw.py redraws them)
 | Inference program on Solana storing the record | Layout only; no program, no transactions |
 | zk receipt of the Lean kernel | Research |
 | Verification registry for deployed programs | Proposed |
+| Rule layer between words and Lean; judgment clauses routed to a jury | Next |
 
 MIT licensed. Part of [Verafy](https://verafy.ai).
