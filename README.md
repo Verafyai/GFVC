@@ -19,6 +19,19 @@ GFVC joins the two. It takes the words (or code an agent already wrote), compile
 
 This is the compiler behind the essay [Generative Formal Verification for Blockchain Agents](https://www.rexstjohn.com/writing/generative-formal-verification-for-blockchain-agents), and a way to turn the inference prompts in [Verafy Harness](https://github.com/Verafyai/verafyHarness) into inference programs.
 
+## Why now
+
+<p align="center"><img src="assets/cost-over-time.png" alt="Cost per line of code verified falls from $350 to $700 for seL4 in 2009 to a few dollars for agent-written SymCrypt proofs in 2026 and cents for GFVC policy rules (modeled), while the size of verified code grows from 8,700 lines to about 140,000 instructions" width="100%"></p>
+
+The cost of a verified line has fallen by orders of magnitude, and the programs being verified have grown by more than an order of magnitude. Sources:
+- seL4: [Klein et al.](https://www.trustworthy.systems/publications/nicta_full_text/4180.pdf) and [Trustworthy Systems](https://trustworthy.systems/projects/OLD/l4.verified/numbers)
+- SymCrypt: [Aeneas, Rust and Lean](https://arxiv.org/html/2609.15648)
+- CompCert in Lean: [CompCert4Lean](https://arxiv.org/abs/2611.21084)
+- Signal: [AlphaProof Code](https://deepmind.google/blog/introducing-alphaproof-code/)
+- GFVC: modeled
+
+The comparisons are not like for like, and every result rests on specs people reviewed.
+
 ## The pipeline
 
 <p align="center"><img src="assets/pipeline.png" alt="The seven GFVC stages: intent, formalize, kernel, read back, ratify, cache, inscribe" width="100%"></p>
